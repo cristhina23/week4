@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>CCTech.Blazor.UI</id>
+    <version>0.1.0-alpha1</version>
+    <authors>Cristhina Chacon</authors>
+    <description>This is a Razor component library with a cool modal window component.</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.AspNetCore.Components.Web" version="8.0.27" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\bin\Release\net8.0\FirstClassLibrary.dll" target="lib\net8.0\FirstClassLibrary.dll" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\scopedcss\projectbundle\CCTech.Blazor.UI.bundle.scp.css" target="staticwebassets\CCTech.Blazor.UI.9jsrgkjxuw.bundle.scp.css" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\wwwroot\background.png" target="staticwebassets\background.png" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\wwwroot\exampleJsInterop.js" target="staticwebassets\exampleJsInterop.js" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\staticwebassets\msbuild.CCTech.Blazor.UI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props" target="build\Microsoft.AspNetCore.StaticWebAssetEndpoints.props" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\staticwebassets\msbuild.CCTech.Blazor.UI.Microsoft.AspNetCore.StaticWebAssets.props" target="build\Microsoft.AspNetCore.StaticWebAssets.props" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\staticwebassets\msbuild.build.CCTech.Blazor.UI.props" target="build\CCTech.Blazor.UI.props" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.CCTech.Blazor.UI.props" target="buildMultiTargeting\CCTech.Blazor.UI.props" />
+    <file src="C:\Users\lenovo\Desktop\cristhina\BYU\TERM-9\CSE-325\week4\FirstClassLibrary\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.CCTech.Blazor.UI.props" target="buildTransitive\CCTech.Blazor.UI.props" />
+  </files>
+</package>
